@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+.openidea/
+build/
+*.dSYM
+*.xcworkspace
+xcuserdata/
+.DS_Store
